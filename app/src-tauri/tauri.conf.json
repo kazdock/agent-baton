@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Agent Baton",
+  "version": "0.1.0",
+  "identifier": "com.kazuhideoki.agentbaton",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Agent Baton",
+        "width": 960,
+        "height": 600,
+        "minWidth": 640,
+        "minHeight": 360
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns"
+    ],
+    "resources": {
+      "../../LICENSE": "LICENSE",
+      "../../THIRD_PARTY_NOTICES.txt": "THIRD_PARTY_NOTICES.txt",
+      "../../shared/backend-en.json": "shared/backend-en.json",
+      "../../assets/desktop": "backend/desktop",
+      "../../assets/tendencies.py": "backend/tendencies.py",
+      "../../assets/history_ai.py": "backend/history_ai.py",
+      "../../assets/adapter_tools.py": "backend/adapter_tools.py",
+      "../../skills/agent-baton-adapter/": "skills/agent-baton-adapter/",
+      "../../docs/adapter-v1.md": "docs/adapter-v1.md",
+      "../../assets/mobile.py": "backend/mobile.py",
+      "../../assets/doctor.py": "backend/doctor.py",
+      "../../assets/cli.py": "backend/cli.py",
+      "../../assets/diagnostics.py": "backend/diagnostics.py",
+      "../../assets/adapter_guard.py": "backend/adapter_guard.py",
+      "../../assets/external.py": "backend/external.py",
+      "../../assets/providers.py": "backend/providers.py",
+      "../../assets/adapter_sdk.py": "backend/adapter_sdk.py",
+      "../../assets/baton.py": "backend/baton.py",
+      "../../assets/baton_adapters.py": "backend/baton_adapters.py",
+      "../../assets/baton_board.py": "backend/baton_board.py",
+      "../../assets/baton_common.py": "backend/baton_common.py",
+      "../../assets/baton_receipts.py": "backend/baton_receipts.py",
+      "../../assets/baton_routes.py": "backend/baton_routes.py",
+      "../../assets/baton_transfer.py": "backend/baton_transfer.py",
+      "../../assets/dialogue.py": "backend/dialogue.py",
+      "../../assets/baton_store.py": "backend/baton_store.py",
+      "../../adapters/": "adapters/",
+      "../../assets/session_inventory.py": "backend/session_inventory.py"
+    },
+    "macOS": {
+      "minimumSystemVersion": "13.0",
+      "signingIdentity": "-"
+    }
+  }
+}

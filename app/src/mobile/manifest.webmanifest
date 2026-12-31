@@ -1,0 +1,6 @@
+{
+  "name": "Agent Baton", "short_name": "Baton",
+  "start_url": "/", "display": "standalone", "background_color": "#f4f6f7",
+  "theme_color": "#056658",
+  "icons": [{"src":"/icon.png","sizes":"512x512","type":"image/png"}]
+}

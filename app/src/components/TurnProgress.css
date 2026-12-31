@@ -1,0 +1,29 @@
+.turn-progress {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  vertical-align: middle;
+  font: 600 11px/15px system-ui;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+.turn-scale {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--text) 7%, transparent);
+}
+.turn-scale > span {
+  padding-left: 3px;
+  border-left: 1.5px solid currentColor;
+  line-height: 10px;
+  letter-spacing: 1px;
+}
+.turn-note {
+  color: var(--muted);
+  font-weight: 400;
+}

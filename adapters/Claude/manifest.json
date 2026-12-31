@@ -1,0 +1,69 @@
+{
+  "id": "Claude",
+  "bundleIds": [
+    "com.anthropic.claudefordesktop"
+  ],
+  "capabilities": [
+    "diagnose",
+    "list_sessions",
+    "resolve_session",
+    "read_messages",
+    "foreground_session",
+    "open_session",
+    "new_session",
+    "paste",
+    "unread",
+    "archive",
+    "revision",
+    "resolve_many",
+    "recent_sessions",
+    "receipt_candidates",
+    "linked_title",
+    "prepare_composer",
+    "check_composer"
+  ],
+  "openRequiresAccessibility": true,
+  "protocolVersion": 1,
+  "name": "Claude",
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "adapter.py"
+  ],
+  "worker": true,
+  "errorDetails": true,
+  "order": 2,
+  "color": "claude",
+  "messageFormat": "pasted",
+  "sessionIdPrefix": "local_",
+  "foregroundRequiresAccessibility": true,
+  "archiveRequiresAccessibility": true,
+  "timeoutMs": {
+    "diagnose": 20000,
+    "archive": 18000,
+    "list_sessions": 18000,
+    "unread": 18000,
+    "open_session": 75000,
+    "new_session": 75000,
+    "paste": 30000,
+    "foreground_session": 3500,
+    "prepare_composer": 75000,
+    "check_composer": 4000,
+    "read_messages": 15000,
+    "revision": 3000,
+    "resolve_many": 4000,
+    "receipt_candidates": 4000,
+    "recent_sessions": 10000,
+    "linked_title": 5000
+  },
+  "desktopCapture": "board-current",
+  "legacyPeer": "Codex",
+  "starred": true,
+  "sidebar": true,
+  "warnings": {
+    "claude_unread_unavailable": "Claude のサイドバーから未読状態を取得できませんでした。",
+    "claude_metadata_skipped": "一部のセッション情報を読み飛ばしました。",
+    "claude_desktop_live_status_unavailable": null
+  },
+  "historyLimitMiB": 64
+}

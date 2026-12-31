@@ -1,0 +1,7 @@
+node_modules/
+.work/
+dist/
+assets/desktop
+__pycache__/
+app/src-tauri/target/
+app/src-tauri/gen/

@@ -1,0 +1,24 @@
+name: Integration problem
+description: Report a broken session list, handoff or receipt.
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples. Remove conversations, titles, paths, identifiers and credentials. Report security issues privately."
+  - type: textarea
+    id: environment
+    attributes:
+      label: Agent Baton, macOS, CPU and affected app versions
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Steps, expected result and observed result
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted diagnostics
+      description: "Review the report from Settings or make doctor JSON=1 before pasting."
+      render: json
