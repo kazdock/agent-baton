@@ -39,3 +39,13 @@ check:
 
 publish:
 	python3 scripts/publish.py
+
+.PHONY: build-site preview-site deploy-site
+build-site:
+	python3 site/build.py
+
+preview-site: build-site
+	python3 -m http.server 8787 --bind 127.0.0.1 --directory site/public
+
+deploy-site: build-site
+	wrangler deploy --config site/wrangler.jsonc

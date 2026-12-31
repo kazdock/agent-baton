@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+<meta charset="utf-8">
+<script>
+try {
+  if (location.pathname === "/" && !location.hash && !location.search &&
+      localStorage.getItem("baton.lang") !== "en" &&
+      (localStorage.getItem("baton.lang") === "ja" || navigator.language.startsWith("ja"))) {
+    location.replace("/ja/");
+  }
+} catch {}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Baton — $title</title>
+<meta name="description" content="$intro">
+<link rel="canonical" href="https://agent-baton.kazdock.com$path">
+<link rel="alternate" hreflang="en" href="https://agent-baton.kazdock.com/">
+<link rel="alternate" hreflang="ja" href="https://agent-baton.kazdock.com/ja/">
+<link rel="alternate" hreflang="x-default" href="https://agent-baton.kazdock.com/">
+<meta property="og:title" content="Agent Baton — $title">
+<meta property="og:description" content="$intro">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="$locale">
+<meta property="og:url" content="https://agent-baton.kazdock.com$path">
+<meta property="og:image" content="https://agent-baton.kazdock.com/assets/og-$lang.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/demo.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#demo"><img src="/assets/icon.png" alt="" width="38" height="38">Agent Baton</a>
+<nav><a href="#start">$start</a><a href="#design">$how</a><a href="#privacy">$privacy</a></nav>
+<div class="languages"><a href="/?lang=en" lang="en" hreflang="en">EN</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a></div>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="lead">
+<div class="eyebrow"><i></i>$overline</div>
+<h1>$first<br><em>$second</em></h1>
+<p>$intro</p>
+<div class="actions">
+<a class="primary" href="https://github.com/kazdock/agent-baton/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>$download</a>
+<a class="secondary" href="https://github.com/kazdock/agent-baton">GitHub ↗</a>
+</div>
+<small>$hint<br>Apple silicon · macOS 13+ · $signed</small>
+</div>
+<div class="tour" id="demo" data-step="0" role="region" aria-label="$demo">
+<div class="window">
+<div class="top"><span class="lights" aria-hidden="true"></span>Agent Baton<span class="step">01 / 04</span></div>
+<div class="scene">
+<div class="route">
+<strong class="codex"><span>⌘</span> Codex</strong>
+<div class="track"><svg viewBox="0 0 120 20" preserveAspectRatio="none" aria-hidden="true"><path d="M1 10h115m-8-7 8 7-8 7"/></svg><i></i></div>
+<strong class="claude"><span>✳</span> Claude</strong>
+</div>
+<div class="sheet">
+<div class="label"><span id="who">$from</span><span id="state">$draft</span></div>
+<p id="request">$review</p>
+<div class="quote"><b>Codex</b><span>$proposal</span></div>
+<div class="reply"><b>Claude</b><span>$reply</span></div>
+<div class="removed">✓ $removed</div>
+<div class="hold"><span>↵</span> $hold</div>
+</div>
+</div>
+<div class="controls">
+<button id="play" aria-label="$pause" data-play="$play" data-pause="$pause">Ⅱ</button>
+<div class="steps">
+<button aria-pressed="true" data-who="$from" data-state="$draft" data-request="$review">$one</button>
+<button aria-pressed="false" data-who="Claude" data-state="$received" data-request="$review">$two</button>
+<button aria-pressed="false" data-who="$back" data-state="$delta" data-request="$apply">$three</button>
+<button aria-pressed="false" data-who="Codex" data-state="$draft" data-request="$apply">$four</button>
+</div>
+</div></div>
+<div class="caption"><span>$demo</span><button id="show">$actual ↗</button></div>
+<dialog aria-label="$actual"><form method="dialog"><span>$actual</span><button aria-label="$close">✕</button></form><img alt="$alt" data-src="/assets/round-trip.gif"></dialog>
+</div>
+</section>
+<section class="band"><div class="wrap trio">
+<article><span class="dot purple">01</span><h2>$value1</h2><p>$text1</p></article>
+<article><span class="dot green">02</span><h2>$value2</h2><p>$text2</p></article>
+<article><span class="dot orange">03</span><h2>$value3</h2><p>$text3</p></article>
+</div></section>
+<section class="wrap split" id="start">
+<div><div class="eyebrow">01 / $start</div><h2>$handoff</h2>
+<a href="https://github.com/kazdock/agent-baton/releases/latest">$download ↗</a>
+<button class="board" aria-label="$actual"><img src="/assets/board.png" alt="$alt" width="1024" height="800" loading="lazy"><span>▶ $actual</span></button></div>
+<ol><li>$install</li><li>$clt <code>xcode-select --install</code></li><li>$permission</li><li>$before <kbd>⌃⌥P</kbd>$after <kbd>⌘Return</kbd> $send</li></ol>
+</section>
+<section class="wrap split" id="design">
+<div><div class="eyebrow">02 / $how</div><h2>$behind</h2>
+<a href="https://github.com/kazdock/agent-baton/blob/main/docs/architecture.md">$architecture ↗</a></div>
+<div><div class="diagram"><span>$d1</span> → <span>$d2</span> → <span>$d3</span></div>
+<p>$match</p><p>$stack</p><a href="https://github.com/kazdock/agent-baton/blob/main/skills/agent-baton-adapter/SKILL.md">$skill ↗</a></div>
+</section>
+<section class="wrap split" id="privacy">
+<div><div class="eyebrow">03 / $privacy</div><h2>$local</h2></div>
+<div><p>$data</p><p>$ai</p><a href="https://github.com/kazdock/agent-baton/blob/main/PRIVACY.md">$policy ↗</a></div>
+</section>
+</main>
+<footer class="wrap"><b>Agent Baton</b>
+<a href="https://github.com/kazdock/agent-baton">GitHub</a>
+<a href="https://github.com/kazdock/agent-baton/releases">Releases</a>
+<a href="https://github.com/kazdock/agent-baton/blob/main/docs/usage.md">日本語ガイド</a>
+<a href="https://github.com/kazdock/agent-baton/blob/main/SECURITY.md">Security</a>
+<a href="https://github.com/kazdock/agent-baton/blob/main/LICENSE">MIT License</a>
+</footer>
+</body></html>

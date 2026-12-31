@@ -2,9 +2,9 @@
 
 Move a coding conversation between **Codex, Antigravity and Claude Code** on macOS. Ask a second agent to review a change, then bring its feedback back without quoting the original answer again.
 
-複数のAIコーディングアプリの間で、会話の差分を引き継ぐmacOSアプリです。最後の送信は自分で確認して行います。[日本語ガイド](docs/usage.md)
+複数のAIコーディングアプリの間で、会話の差分を引き継ぐmacOSアプリです。最後の送信は自分で確認して行います。[日本語サイト](https://agent-baton.kazdock.com/ja/) · [日本語ガイド](docs/usage.md)
 
-[Download for Apple silicon](https://github.com/kazdock/agent-baton/releases/latest) · [How it works](docs/architecture.md) · [Privacy](PRIVACY.md)
+[Website](https://agent-baton.kazdock.com/) · [Download for Apple silicon](https://github.com/kazdock/agent-baton/releases/latest) · [How it works](docs/architecture.md) · [Privacy](PRIVACY.md)
 
 ![A review round trip with synthetic conversations in the Agent Baton UI](docs/round-trip.gif)
 
