@@ -17,8 +17,11 @@ for lang, path in (("en", "/"), ("ja", "/ja/")):
 
 if OUT.exists():
     shutil.rmtree(OUT)
-shutil.copytree(SITE / "assets", OUT / "assets")
-(OUT / "assets/_headers").rename(OUT / "_headers")
+# Publish only the site's assets, even if a designer keeps drafts alongside them.
+(OUT / "assets").mkdir(parents=True)
+for name in ("style.css", "demo.js", "board.png", "og-en.png", "og-ja.png"):
+    shutil.copyfile(SITE / "assets" / name, OUT / "assets" / name)
+shutil.copyfile(SITE / "assets/_headers", OUT / "_headers")
 shutil.copyfile(SITE.parent / "docs/round-trip.gif", OUT / "assets/round-trip.gif")
 shutil.copyfile(SITE.parent / "app/src-tauri/icons/128x128.png", OUT / "assets/icon.png")
 for path, html in pages.items():
