@@ -21,11 +21,12 @@ nav{gap:32px;margin-left:auto;margin-right:48px}
 .hero{display:grid;grid-template-columns:1fr 1.07fr;align-items:center;gap:4%;padding:clamp(58px,6vw,98px) 0}
 .eyebrow,.step,.dot,.label{font:600 12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.075em}
 .eyebrow{gap:10px;color:var(--accent);text-transform:uppercase}
+.eyebrow:lang(ja){text-transform:none;letter-spacing:.02em}
 .eyebrow i{background:var(--codex);width:8px;height:8px;border-radius:50%;box-shadow:0 0 0 4px var(--soft);margin-left:4px}
 h1,h2,p{margin:0}
 h1{font-size:clamp(45px,5.6vw,75px);letter-spacing:-.061em;font-weight:650;line-height:1.03;margin:24px 0}
 em{font:italic 1.09em/1.04 Georgia,serif;letter-spacing:-.064em;color:var(--accent)}
-h1:lang(ja){font-size:clamp(40px,5vw,66px);letter-spacing:-.06em;line-height:1.26}
+h1:lang(ja){font-size:clamp(30px,3.4vw,44px);letter-spacing:-.04em;line-height:1.35}
 em:lang(ja){font:inherit}
 p,li{color:var(--muted);text-wrap:pretty}
 .lead p{font-size:clamp(17px,1.45vw,20px);max-width:46ch;line-height:1.55}
@@ -99,7 +100,7 @@ footer b{margin-right:auto}
 @media(max-width:900px){
  nav{display:none}.hero,.trio,.split{grid-template-columns:100%;gap:36px}
  .wrap{width:min(92%,640px)}.hero{padding:44px 0}.bar{min-height:68px}
- h1{font-size:clamp(40px,10vw,68px)}h1:lang(ja){font-size:clamp(35px,9vw,58px)}
+ h1{font-size:clamp(40px,10vw,68px)}h1:lang(ja){font-size:clamp(24px,7.7vw,44px)}
  .trio,.split{padding:40px 0;gap:24px}.sheet{height:274px}
  .lead p:lang(ja){font-size:16px}.lead p{max-width:52ch}.actions{margin-top:22px}
 }
@@ -121,3 +122,14 @@ footer b{margin-right:auto}
 #start ol{align-self:center}
 #start li+li{margin-top:24px}
 #start code{display:block;width:fit-content;margin-top:8px}
+
+.trio h2:lang(ja){font-size:clamp(18px,1.85vw,24px);text-wrap:balance}
+.split h2:lang(ja){font-size:clamp(24px,2.45vw,34px);text-wrap:balance}
+.caption:lang(ja),.label:lang(ja){flex-wrap:wrap;gap:4px 10px}
+@media(max-width:375px){
+ .steps:lang(ja){display:grid;grid-template-columns:1fr 1fr}
+ .caption:lang(ja){justify-content:center}
+ .actions:lang(ja) a{flex:1 0 auto}
+}
+
+.lead small:lang(ja){text-wrap:balance}
